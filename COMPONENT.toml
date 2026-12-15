@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-basenc"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "basenc(1)-compatible base32/base64-family encoder/decoder"
+upstream = []
+
+[contract]
+provides = ["basenc"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
