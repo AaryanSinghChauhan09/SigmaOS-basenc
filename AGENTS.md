@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - basenc(1)-compatible base32/base64-family encoder/decoder
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-basenc-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
