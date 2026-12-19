@@ -1,6 +1,6 @@
 ---
 name: sigmaos-basenc-maintenance
-description: Maintain SigmaOS-basenc (system): basenc(1)-compatible base32/base64-family encoder/decoder
+description: "Maintain SigmaOS-basenc (system): basenc(1)-compatible base32/base64-family encoder/decoder"
 ---
 
 # SigmaOS-basenc Maintenance & Parity Skill
